@@ -183,6 +183,7 @@
     try { localStorage.setItem('tc.rules:' + state.parsed.title, JSON.stringify(keep)); } catch (e) { /* */ }
   }
   var form = $('rules');
+  form.addEventListener('submit', function (e) { e.preventDefault(); });
   form.addEventListener('input', onRule);
   form.addEventListener('change', onRule);
   function onRule(e) {
