@@ -1,4 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://myangbodanny.github.io/tokchulseok/</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://myangbodanny.github.io/tokchulseok/</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://myangbodanny.github.io/tokchulseok/guide/</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://myangbodanny.github.io/tokchulseok/guide/kakaotalk-attendance-check.html</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://myangbodanny.github.io/tokchulseok/guide/kakaotalk-export-participation-rate.html</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://myangbodanny.github.io/tokchulseok/guide/find-inactive-members.html</loc><lastmod>2026-12-28</lastmod><changefreq>monthly</changefreq></url>
 </urlset>
