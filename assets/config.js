@@ -7,7 +7,7 @@ window.TC_CONFIG = {
   priceLabel: '$14',
   priceNote: '약 2만원 · 한 번 결제, 평생 사용',
   // 무료판 공지 끝에 붙는 링크 (배포 주소가 정해지면 바꾼다)
-  siteUrl: 'https://tokchulseok.pages.dev/',
+  siteUrl: 'https://myangbodanny.github.io/tokchulseok/',
   freeDays: 7,
   reverifyDays: 7,   // 이 기간마다 조용히 재검증
   graceDays: 30      // 오프라인일 때 마지막 검증 후 허용 기간
