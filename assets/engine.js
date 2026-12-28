@@ -198,8 +198,10 @@
 
   function csvCell(v) {
     var s = String(v == null ? '' : v);
-    if (/^[=+\-@]/.test(s)) s = "'" + s;           // CSV injection guard
-    return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+    // CSV injection guard: a cell starting with = + - @ tab or CR could run as a formula.
+    // A lone "-" (rest-day mark) is plain text in Excel/Numbers, so it stays as is.
+    if (s !== '-' && /^[=+\-@\t\r]/.test(s)) s = "'" + s;
+    return /[",\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
   }
 
   function toCSV(result, opts) {
