@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>단톡방 미참여자 확인하는 법 — 오늘 안 한 사람, 한 번도 안 한 사람 | 톡출석</title>
-<meta name="description" content="카카오톡 단톡방에서 오늘 인증 안 한 사람, 며칠째 참여 안 한 사람, 한 번도 말하지 않은 사람을 찾는 방법. 대화 내보내기로 확인하는 법과 파일로 잡히지 않는 경우까지 정리했어요.">
+<title>카톡 단톡방 미참여자 확인하는 법 — 오늘 미인증·장기 미참여·눈팅 멤버 | 톡출석</title>
+<meta name="description" content="카톡 단톡방에서 오늘 인증 안 한 사람, 며칠째 조용한 사람, 한 번도 말하지 않은 눈팅 멤버를 찾는 법. 대화 내보내기 파일로 미참여자 명단을 뽑고, 파일에 안 잡히는 사람까지 인원수로 맞춰 보는 방법을 단계별로 정리했어요.">
 <link rel="canonical" href="https://myangbodanny.github.io/tokchulseok/guide/find-inactive-members.html">
-<meta property="og:title" content="단톡방 미참여자 확인하는 법 — 오늘 안 한 사람, 한 번도 안 한 사람">
-<meta property="og:description" content="카카오톡 단톡방에서 오늘 인증 안 한 사람, 며칠째 참여 안 한 사람, 한 번도 말하지 않은 사람을 찾는 방법. 대화 내보내기로 확인하는 법과 파일로 잡히지 않는 경우까지 정리했어요.">
+<meta property="og:title" content="카톡 단톡방 미참여자 확인하는 법 — 오늘 미인증·장기 미참여·눈팅 멤버">
+<meta property="og:description" content="카톡 단톡방에서 오늘 인증 안 한 사람, 며칠째 조용한 사람, 한 번도 말하지 않은 눈팅 멤버를 찾는 법. 대화 내보내기 파일로 미참여자 명단을 뽑고, 파일에 안 잡히는 사람까지 인원수로 맞춰 보는 방법을 단계별로 정리했어요.">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://myangbodanny.github.io/tokchulseok/guide/find-inactive-members.html">
 <meta property="og:image" content="https://myangbodanny.github.io/tokchulseok/store/og.png">
@@ -22,7 +22,7 @@
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/styles.css">
 <link rel="stylesheet" href="../assets/guide.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"단톡방 미참여자, 빠짐없이 확인하는 법","description":"카카오톡 단톡방에서 오늘 인증 안 한 사람, 며칠째 참여 안 한 사람, 한 번도 말하지 않은 사람을 찾는 방법. 대화 내보내기로 확인하는 법과 파일로 잡히지 않는 경우까지 정리했어요.","inLanguage":"ko","step":[{"@type":"HowToStep","position":1,"text":"대화 내보내기 파일로 날짜별 미참여자(✕)를 뽑는다"},{"@type":"HowToStep","position":2,"text":"단톡방 인원수와 집계된 인원을 비교해 \"한 번도 말 안 한 사람\"을 따로 찾는다"},{"@type":"HowToStep","position":3,"text":"미인증 공지를 복사해 부드럽게 알린다"}],"publisher":{"@type":"Organization","name":"코드한잔"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"HowTo","name":"카톡 단톡방 미참여자, 빠짐없이 확인하는 법","description":"카톡 단톡방에서 오늘 인증 안 한 사람, 며칠째 조용한 사람, 한 번도 말하지 않은 눈팅 멤버를 찾는 법. 대화 내보내기 파일로 미참여자 명단을 뽑고, 파일에 안 잡히는 사람까지 인원수로 맞춰 보는 방법을 단계별로 정리했어요.","inLanguage":"ko","step":[{"@type":"HowToStep","position":1,"text":"대화 내보내기 파일로 날짜별 미참여자(✕)를 뽑는다"},{"@type":"HowToStep","position":2,"text":"단톡방 인원수와 집계된 인원을 비교해 \"한 번도 말 안 한 사람\"을 따로 찾는다"},{"@type":"HowToStep","position":3,"text":"미인증 공지를 복사해 부드럽게 알린다"}],"publisher":{"@type":"Organization","name":"코드한잔"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"카톡에서 단톡방 미참여자 목록을 바로 볼 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"카카오톡에는 사람별 참여 횟수나 미참여자 목록을 보여 주는 메뉴가 따로 없어요. 숫자 1(안 읽은 사람 수)은 읽었는지만 알려 줄 뿐 누가 말했는지는 알려 주지 않아요. 대화 내보내기 파일을 집계하는 것이 가장 정확한 방법이에요."}},{"@type":"Question","name":"며칠 동안 조용해야 \"장기 미참여\"로 봐야 하나요?","acceptedAnswer":{"@type":"Answer","text":"정해진 기준은 없어요. 매일 인증 챌린지는 3일 연속 ✕, 주 1회 모임은 2주 연속 ✕처럼 방의 인증 주기의 2~3배를 기준으로 잡으면 무리가 없어요. 기준은 공지에 미리 적어 두세요."}},{"@type":"Question","name":"방장이나 봇은 미참여자에서 빼고 싶어요.","acceptedAnswer":{"@type":"Answer","text":"톡출석의 \"제외할 사람 (방장·봇 등)\"에서 이름을 고르면 출석표와 공지에서 빠져요. 인원수를 비교할 때도 제외한 사람 수를 함께 빼 주세요."}},{"@type":"Question","name":"중간에 들어오거나 나간 사람도 미참여로 세지나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 입장 전 날짜와 퇴장 후 날짜는 미참여(✕)로 세지 않고, 출석표 이름 옆에 \"중간 입장\"·\"퇴장\" 표시가 붙어요."}},{"@type":"Question","name":"닉네임을 바꾼 사람이 두 명으로 보여요.","acceptedAnswer":{"@type":"Answer","text":"내보내기 파일에는 그때그때의 닉네임이 남아서 같은 사람이 두 줄로 보일 수 있어요. 옛 닉네임을 제외 목록에 넣고 보시면 됩니다."}},{"@type":"Question","name":"대화 내용이 어딘가로 전송되나요?","acceptedAnswer":{"@type":"Answer","text":"아니요. 파일은 내 브라우저 안에서만 읽고 계산해요. 서버가 없어서 대화 내용을 보낼 곳도 없어요."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"톡출석","item":"https://myangbodanny.github.io/tokchulseok/"},{"@type":"ListItem","position":2,"name":"단톡방 운영 안내","item":"https://myangbodanny.github.io/tokchulseok/guide/"},{"@type":"ListItem","position":3,"name":"미참여자 확인"}]}]}</script>
 </head>
 <body>
 <a class="sr-only" href="#main">본문으로 건너뛰기</a>
@@ -44,7 +44,7 @@
 <article class="article">
   <nav class="crumbs" aria-label="위치"><a href="../">톡출석</a> › <a href="./">안내</a> › 미참여자 확인</nav>
   <span class="eyebrow">단톡방 운영 안내</span>
-  <h1>단톡방 미참여자,<br>빠짐없이 확인하는 법</h1>
+  <h1>카톡 단톡방 미참여자,<br>빠짐없이 확인하는 법</h1>
   <p class="lede">"오늘 누가 안 했지?", "몇 주째 조용한 사람은 누구지?" — 단톡방 멤버 목록과 대화 기록을 맞대 보면 정확히 찾을 수 있어요.</p>
   <div class="tldr"><b>요약</b><ol><li>대화 내보내기 파일로 날짜별 미참여자(✕)를 뽑는다</li><li>단톡방 인원수와 집계된 인원을 비교해 "한 번도 말 안 한 사람"을 따로 찾는다</li><li>미인증 공지를 복사해 부드럽게 알린다</li></ol></div>
 
@@ -68,6 +68,19 @@
   <li><b>출석표에서 ✕ 찾기</b><p>✕가 미참여예요. 줄을 따라 보면 며칠째 연속인지 바로 보여요. 중간에 나간 사람은 퇴장 후가 · 로 표시돼 미참여로 세지 않아요.</p></li>
   <li><b>기준 날짜 바꿔 공지 복사</b><p>"단톡방 공지"에서 날짜를 고르면 그날 미인증 명단이 공지 문구로 만들어져요.</p></li>
 </ol>
+
+<h2>예시: 8명 독서 인증방, 한 주 결과</h2>
+<p>"매일 밤 12시 전 #인증 키워드" 규칙으로 7일을 집계하면 이렇게 나뉘어요. 숫자는 이해를 돕기 위한 예시예요.</p>
+<div class="tblscroll"><table class="devices">
+  <thead><tr><th>구분</th><th style="white-space:nowrap">인원</th><th>다음 행동</th></tr></thead>
+  <tbody>
+    <tr><td>7일 모두 인증</td><td>4명</td><td>공지에서 칭찬 한 줄</td></tr>
+    <tr><td>오늘만 미인증</td><td>2명</td><td>밤 10시쯤 숫자만 공지 ("오늘 6/8명")</td></tr>
+    <tr><td>3일 연속 ✕</td><td>1명</td><td>1:1로 안부 묻기</td></tr>
+    <tr><td>파일에 이름 없음</td><td>1명</td><td>인원수 비교로 찾기 (아래 3단계)</td></tr>
+  </tbody>
+</table></div>
+<p>그래서 공지는 "오늘 미인증 2명"만 다루고, 연속 미참여와 눈팅 멤버는 따로 챙기는 편이 방 분위기를 덜 해쳐요.</p>
 
 <h2>3. "한 번도 말 안 한 사람"은 따로 확인하세요</h2>
 <p>내보내기 파일에는 <b>메시지를 보냈거나 입장·퇴장 기록이 있는 사람</b>만 남아요. 파일이 시작되기 전에 들어와 한 마디도 안 한 사람은 파일에 이름이 아예 없습니다. 어떤 도구를 써도 파일만으로는 이 사람들을 찾을 수 없어요.</p>
@@ -108,6 +121,16 @@
     </tbody>
   </table></div>
   <p><a href="../#pricing">무료판·Pro 가격 자세히 보기 →</a></p>
+
+  <section class="faq" aria-labelledby="faqH">
+    <h2 id="faqH">자주 묻는 질문</h2>
+    <details><summary>카톡에서 단톡방 미참여자 목록을 바로 볼 수 있나요?</summary><p>카카오톡에는 사람별 참여 횟수나 미참여자 목록을 보여 주는 메뉴가 따로 없어요. 숫자 1(안 읽은 사람 수)은 읽었는지만 알려 줄 뿐 누가 말했는지는 알려 주지 않아요. 대화 내보내기 파일을 집계하는 것이 가장 정확한 방법이에요.</p></details>
+    <details><summary>며칠 동안 조용해야 "장기 미참여"로 봐야 하나요?</summary><p>정해진 기준은 없어요. 매일 인증 챌린지는 3일 연속 ✕, 주 1회 모임은 2주 연속 ✕처럼 방의 인증 주기의 2~3배를 기준으로 잡으면 무리가 없어요. 기준은 공지에 미리 적어 두세요.</p></details>
+    <details><summary>방장이나 봇은 미참여자에서 빼고 싶어요.</summary><p>톡출석의 "제외할 사람 (방장·봇 등)"에서 이름을 고르면 출석표와 공지에서 빠져요. 인원수를 비교할 때도 제외한 사람 수를 함께 빼 주세요.</p></details>
+    <details><summary>중간에 들어오거나 나간 사람도 미참여로 세지나요?</summary><p>아니요. 입장 전 날짜와 퇴장 후 날짜는 미참여(✕)로 세지 않고, 출석표 이름 옆에 "중간 입장"·"퇴장" 표시가 붙어요.</p></details>
+    <details><summary>닉네임을 바꾼 사람이 두 명으로 보여요.</summary><p>내보내기 파일에는 그때그때의 닉네임이 남아서 같은 사람이 두 줄로 보일 수 있어요. 옛 닉네임을 제외 목록에 넣고 보시면 됩니다.</p></details>
+    <details><summary>대화 내용이 어딘가로 전송되나요?</summary><p>아니요. 파일은 내 브라우저 안에서만 읽고 계산해요. 서버가 없어서 대화 내용을 보낼 곳도 없어요.</p></details>
+  </section>
 
   <h2>함께 보면 좋은 글</h2>
   <ul class="related">
