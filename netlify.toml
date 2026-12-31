@@ -1,0 +1,5 @@
+# 톡출석 — Netlify (CLI 배포: netlify deploy --dir build/tokchulseok-pages)
+# 빌드 없음, 저장소 루트 = 사이트 루트
+[build]
+  publish = "."
+  command = ""

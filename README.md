@@ -2,6 +2,6 @@
 
 카카오톡 단톡방 챌린지·스터디의 인증·출석·벌금을 대화 내보내기 파일 하나로 정리하는 웹 도구입니다.
 
-- 사이트: https://myangbodanny.github.io/tokchulseok/
+- 사이트: https://tokchulseok.netlify.app/
 - 대화 파일은 브라우저 안에서만 처리되며 어디에도 전송되지 않습니다.
 - 만든 곳: 코드한잔 · 카카오와 관련 없는 독립 도구입니다.

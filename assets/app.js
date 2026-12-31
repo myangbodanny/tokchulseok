@@ -68,7 +68,9 @@
       $('licH').textContent = 'Pro 사용 중';
       $('licDesc').textContent = '이 브라우저에서 Pro가 켜져 있어요.' + (info && info.email ? ' (' + info.email + ')' : '');
       $('licKey').value = info && info.key ? info.key : '';
-      $('licGo').textContent = '이 기기에서 해제';
+      $('licKey').parentNode.hidden = !!cfg.offlinePro;
+      if (cfg.offlinePro) $('licDesc').textContent = '오프라인 Pro판이라 모든 기능이 열려 있어요. 인터넷 연결 없이 이 파일만으로 동작해요.';
+      $('licGo').textContent = cfg.offlinePro ? '확인' : '이 기기에서 해제';
       $('licGo').dataset.mode = 'off';
     } else {
       $('licH').textContent = 'Pro 잠금 해제';
@@ -107,13 +109,36 @@
     setStatus('“' + esc(file.name) + '” 읽는 중…');
     var fr = new FileReader();
     fr.onload = function () {
-      try { load(P.decode(fr.result), null, file.name); }
+      var text = P.decode(fr.result);
+      var B = window.TCBackup, items = B && /^\s*\{/.test(text) ? B.parse(text) : null;
+      if (items) { importSettings(items, true); return; }
+      try { load(text, null, file.name); }
       catch (e) { setStatus('파일을 읽다가 문제가 생겼어요. 다른 파일로 다시 시도해 주세요.', true); }
     };
     fr.onerror = function () { setStatus('파일을 열 수 없어요. 다시 골라 주세요.', true); };
     fr.readAsArrayBuffer(file);
   }
   $('file').addEventListener('change', function () { readFile(this.files[0]); this.value = ''; });
+
+  // ---------- settings moved from the old address (backup file or #tc-import=) ----------
+  function importSettings(items, fromFile) {
+    var B = window.TCBackup, sum = B.summary(items), n = B.apply(items, null, !!fromFile);
+    var parts = [];
+    if (sum.rules) parts.push('방 규칙 ' + sum.rules + '개');
+    if (sum.license) parts.push('Pro 키');
+    setStatus(n ? '이전 주소의 설정(' + (parts.join(', ') || '화면 모드') + ')을 가져왔어요. 이제 카톡 대화 파일을 올리면 저장된 규칙이 그대로 적용돼요.' : '가져올 새 설정이 없어요. 이미 이 주소에 같은 설정이 있어요.');
+    var th = items['tc.theme']; if (th) document.documentElement.setAttribute('data-theme', th);
+    paintPro(); L.refresh().then(paintPro);
+    toast(n ? '설정을 옮겼어요' : '이미 옮겨진 설정이에요');
+  }
+  (function hashImport() {
+    var B = window.TCBackup; if (!B) return;
+    var got = B.fromHash(location.hash);
+    if (!got) return;
+    history.replaceState(null, '', location.pathname + location.search + (got.rest ? '#' + got.rest : ''));
+    if (got.items) importSettings(got.items, false);
+    else setStatus('설정을 옮기는 링크가 손상됐어요. 이전 주소에서 “백업 파일 받기”로 받은 파일을 여기에 올려 주세요.', true);
+  })();
   ['dragenter', 'dragover'].forEach(function (t) { document.addEventListener(t, function (e) { e.preventDefault(); drop.classList.add('over'); }); });
   ['dragleave', 'drop'].forEach(function (t) { document.addEventListener(t, function (e) { e.preventDefault(); if (t === 'drop' || e.target === document.documentElement) drop.classList.remove('over'); }); });
   document.addEventListener('drop', function (e) { var f = e.dataTransfer && e.dataTransfer.files[0]; if (f) readFile(f); });
