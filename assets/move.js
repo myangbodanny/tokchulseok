@@ -34,8 +34,8 @@
 
   function show() {
     if (document.getElementById('tc-move')) return;
-    var css = '#tc-move{position:relative;z-index:50;background:#fff7d6;color:#3d2e00;border-bottom:1px solid #e9d48a;font:15px/1.55 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}' +
-      '#tc-move .in{max-width:1072px;margin:0 auto;padding:14px 20px}' +
+    var css = '#tc-move{position:fixed;left:0;right:0;bottom:0;z-index:2147483000;max-height:70vh;overflow:auto;box-shadow:0 -6px 24px rgba(0,0,0,.18);background:#fff7d6;color:#3d2e00;border-top:1px solid #e9d48a;font:15px/1.55 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}' +
+      '#tc-move .in{max-width:1072px;margin:0 auto;padding:14px 20px calc(14px + env(safe-area-inset-bottom))}' +
       '#tc-move b{font-weight:700}#tc-move p{margin:4px 0}' +
       '#tc-move .row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}' +
       '#tc-move a.bt,#tc-move button{font:inherit;font-size:14px;font-weight:600;border-radius:10px;padding:9px 14px;cursor:pointer;text-decoration:none;border:1px solid #c9b45e;background:#fff;color:#3d2e00}' +
@@ -56,8 +56,10 @@
     go.href = NEW + path + location.search + location.hash;
     go.addEventListener('click', function () { go.href = withSettings(); });
     box.querySelector('[data-dl]').addEventListener('click', download);
-    box.querySelector('[data-stay]').addEventListener('click', function () { box.remove(); try { sessionStorage.setItem('tc.move.stay', '1'); } catch (e) {} });
-    document.body.insertBefore(box, document.body.firstChild);
+    box.querySelector('[data-stay]').addEventListener('click', function () { box.remove(); document.body.style.paddingBottom = ''; try { sessionStorage.setItem('tc.move.stay', '1'); } catch (e) {} });
+    document.body.appendChild(box);
+    var pad = function () { document.body.style.paddingBottom = box.isConnected ? box.offsetHeight + 'px' : ''; };
+    pad(); window.addEventListener('resize', pad);
   }
   var stay = false;
   try { stay = sessionStorage.getItem('tc.move.stay') === '1'; } catch (e) {}
